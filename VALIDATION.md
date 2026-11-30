@@ -1,4 +1,19 @@
-# Application validation — 2026-10-11
+# Application validation — 2026-11-29
+
+## v2.0.1 candidate
+
+This non-publishing validation used Fedora 45 KDE, exact build Node **24.22.3** / npm **11.19.1**, and a disposable profile. The application remains based on template v3.0.0 commit `f76f479eaed13dc769c52fd31ad1273fe6de6f26`. Proton's remote wallet implementation was not audited.
+
+- `bash build.sh` completed: locked `npm ci`, configuration and syntax checks, all **47/47** Node tests, icon generation, electron-builder **26.18.1** packaging, and SHA-256 manifest verification. `npm audit --audit-level=high` passed with **0 critical/high and 6 moderate** builder/minimatch-chain package entries. The weekly lockfile-only high audit also passed locally.
+- The generated x86_64 AppImage is **v2.0.1** with Electron **44.11.6**, Chromium **152.0.7977.169**, and embedded Node **24.22.3**. `BUILDINFO.json` recorded the lockfile digest and actual builder, fuses, ImageMagick, Minisign, AppImage toolset, `mksquashfs`, and runtime digests. This local build was untagged and dirty; its metadata is **not** signed release provenance.
+- Native fuse inspection found RunAsNode, Node options, and Node CLI inspection disabled, with ASAR-only loading enabled. Cookie encryption remained at the upstream fuse default; this does not prove cookie encryption on every host.
+- Extract-and-run AppImage and installed native launches passed live renderer sandbox checks: the renderer had three PID namespace levels versus the browser's one, `NoNewPrivs=1`, seccomp mode 2, and an additional seccomp filter. An actual AppImage extract-and-run launch rejected `--no-sandbox` with exit 1. Mounted direct execution could not be exercised: this host returned `fusermount: mount failed: Operation not permitted` for both legacy and beta toolsets.
+- A fresh AppImage extract-and-run session reached `account.proton.me` and displayed the **Proton Wallet: Sign-in** page with a sign-in input. No credentials were entered. A disposable Minisign test key authenticated the actual AppImage copied into a fixture and test `BUILDINFO.json` amended to add the fixture's `v2.0.1` tag; the fixture manifest was regenerated and signed. Signed-path installation, installed sandbox launch, reinstall/update, and profile-preserving uninstall passed in a disposable home. This was a test signature, not the publisher's protected release signature.
+- The optional beta AppImage toolset 1.0.3 and later Electron 45 / Node 26 / npm 12 combination were evaluated in isolated fixtures; see [DEPENDENCIES.md](DEPENDENCIES.md). The release candidate retains toolset 0.0.0 and Electron 44. No RHEL host or unrestricted FUSE mount path was available for this validation.
+
+Signed-in authentication, uploads/downloads, real clipboard flows, notifications, signed-in persistence, encrypted-cookie migration, KDE pin migration in an active user session, and financial operations remain outside this signed-out-only QA scope. No real profile, wallet, funds, seeds, private keys, or financial settings were used. The actual protected GitHub signing and published release remain to be verified after merge, tag, and owner review; users receive this update only by installing that new release manually.
+
+## Historical v2.0.0 validation — 2026-10-11
 
 Wrapper 2.0.0 is based on template v3.0.0 commit `f76f479eaed13dc769c52fd31ad1273fe6de6f26`. This is application-specific verification, not another repository-wide Deep Security Scan or an audit of Proton's remote wallet implementation.
 

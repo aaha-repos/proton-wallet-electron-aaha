@@ -1,8 +1,8 @@
 # proton-wallet-electron-aaha
 
-Unofficial Linux Electron wrapper for [Proton Wallet](https://wallet.proton.me), maintained by Adam And His Agents, independent of Proton. Wrapper **2.0.0** uses [template v3.0.0](https://github.com/adamnold/template-electron-aaha/tree/v3.0.0), commit `f76f479eaed13dc769c52fd31ad1273fe6de6f26`.
+Unofficial Linux Electron wrapper for [Proton Wallet](https://wallet.proton.me), maintained by Adam And His Agents, independent of Proton. This source tree is version **2.0.1** and uses [template v3.0.0](https://github.com/adamnold/template-electron-aaha/tree/v3.0.0), commit `f76f479eaed13dc769c52fd31ad1273fe6de6f26`.
 
-Pins: Electron **44.7.0**, electron-builder **26.17.0**, @electron/fuses **2.1.3**, build Node **24.21.0** / npm **11.19.0**. Signed `BUILDINFO.json` records bundled Chromium/Node/V8 and actual build tools; [VERSION-INVENTORY.json](VERSION-INVENTORY.json) lists every resolved dependency and runtime component. Proton's remote service updates independently and is not bundled or audited by this wrapper release.
+Pins: Electron **44.11.6**, electron-builder **26.18.1**, @electron/fuses **2.1.3**, build Node **24.22.3** / npm **11.19.1**. Signed releases include `BUILDINFO.json` with bundled Chromium/Node/V8 and actual build tools; [VERSION-INVENTORY.json](VERSION-INVENTORY.json) lists resolved dependencies and runtime components. Proton's remote service updates independently and is not bundled or audited by this wrapper release.
 
 ## Install and manual updates
 
@@ -14,9 +14,9 @@ bash install.sh --public-key /independently/trusted/proton-wallet-electron-aaha.
 
 Authenticate [release.pub](release.pub) independently: a key downloaded beside an artifact does not itself establish publisher trust. See [SIGNING.md](SIGNING.md). The installer authenticates before extraction, stages and reverifies the AppImage, then extracts that same image. It ignores `dist/linux-unpacked` and removes `chrome-sandbox`.
 
-Default: `~/.local/opt/aaha/proton-wallet-electron-aaha`. Custom absolute roots ending in `/proton-wallet-electron-aaha` are supported with `--install-root`. Direct AppImage execution requires FUSE, or `APPIMAGE_EXTRACT_AND_RUN=1`, and the same namespace sandbox checks.
+Default: `~/.local/opt/aaha/proton-wallet-electron-aaha`. Custom absolute roots ending in `/proton-wallet-electron-aaha` are supported with `--install-root`. The x86_64 AppImage can also run directly: FUSE mounting must be permitted, or set `APPIMAGE_EXTRACT_AND_RUN=1` to extract and run it. Both paths still require the namespace sandbox checks. The build also creates `dist/linux-unpacked` internally; it is not a published install package or an installer input. This repository does not publish RPM, DEB, Flatpak, Snap, container, or native Qt packages.
 
-Updates are manual: verify/install the new release and restart. There is no background updater. Existing users must install this release to receive its changes; old releases/tags remain historical records with their original names.
+Updates are manual: verify/install a published release and restart. There is no background updater. Existing users will need to install v2.0.1 after it is published to receive its changes; old releases/tags remain historical records with their original names.
 
 ## Upgrade from proton-wallet-aaha
 

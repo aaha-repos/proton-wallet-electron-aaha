@@ -39,9 +39,9 @@ module.exports = {
   "category": "Network;Finance;",
   "comment": "Proton Wallet (Electron Wrapped) by adamsagents.com",
   "keywords": "proton;wallet;bitcoin;crypto;",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Proton Wallet (Electron Wrapped) by adamsagents.com",
-  "repository": "https://github.com/adamnold/proton-wallet-electron-aaha.git",
+  "repository": "https://github.com/aaha-repos/proton-wallet-electron-aaha.git",
   "blockedHosts": [
     "clients2.google.com",
     "clients4.google.com",

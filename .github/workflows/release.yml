@@ -39,7 +39,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
-          node-version: 24.21.0
+          node-version: 24.22.3
           cache: npm
       - run: sudo apt-get update && sudo apt-get install -y imagemagick minisign
       - name: Validate and build without signing credentials
@@ -71,7 +71,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
-          node-version: 24.21.0
+          node-version: 24.22.3
       - run: sudo apt-get update && sudo apt-get install -y minisign
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
         with:

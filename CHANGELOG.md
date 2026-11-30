@@ -1,6 +1,13 @@
 # Changelog
 
-Last Updated: 2026-10-11
+Last Updated: 2026-11-29
+
+## v2.0.1 — unreleased
+
+- Updated the packaged Electron runtime from 44.7.0 to 44.11.6 to address the [eMudhra TLS certificate advisory](https://github.com/electron/electron/security/advisories/GHSA-jr5w-w6x2-84p9).
+- Updated electron-builder to 26.18.1 and exact build Node/npm to 24.22.3/11.19.1; refreshed the lockfile to patched Undici and fast-uri versions. Kept @electron/fuses at 2.1.3.
+- Added a weekly high-severity audit of the lockfile. Six moderate builder/minimatch-chain audit entries remain pending an upstream stable fix.
+- Corrected the repository URL in package and app metadata to the current `aaha-repos` location.
 
 ## v2.0.0 — 2026-10-11
 

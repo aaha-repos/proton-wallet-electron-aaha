@@ -3,10 +3,13 @@ on:
   push:
     branches: [master]
   pull_request:
+  schedule:
+    - cron: '23 8 * * 1'
 permissions:
   contents: read
 jobs:
-  validate-app:
+  audit-dependencies:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -14,7 +17,18 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
-          node-version: 24.21.0
+          node-version: 24.22.3
+      - run: npm audit --audit-level=high --package-lock-only
+  validate-app:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24.22.3
           cache: npm
       - run: sudo apt-get update && sudo apt-get install -y imagemagick minisign
       - run: bash build.sh
