@@ -2,7 +2,7 @@
 
 Last Updated: 2026-11-29
 
-## v2.0.1 — unreleased
+## v2.0.1
 
 - Updated the packaged Electron runtime from 44.7.0 to 44.11.6 to address the [eMudhra TLS certificate advisory](https://github.com/electron/electron/security/advisories/GHSA-jr5w-w6x2-84p9).
 - Updated electron-builder to 26.18.1 and exact build Node/npm to 24.22.3/11.19.1; refreshed the lockfile to patched Undici and fast-uri versions. Kept @electron/fuses at 2.1.3.

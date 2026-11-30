@@ -10,7 +10,7 @@
 
 **Spec:** `STACK-AUDIT-2026-11-29.md`
 
-**Status (2026-11-29):** Stable pins, weekly audit, v2.0.1 candidate build, Fedora KDE signed-out and sandbox checks, and disposable test-key installer checks are complete. AppImage toolset 1.0.3 was evaluated and deferred. Unrestricted FUSE mounting and RHEL runtime checks were unavailable on this host. The branch review, pull request, and protected signed release remain.
+**Status (2026-11-29):** Stable pins, weekly audit, v2.0.1 candidate build, Fedora KDE signed-out and sandbox checks, and disposable test-key installer checks are complete. AppImage toolset 1.0.3 was evaluated and deferred. Unrestricted FUSE mounting and RHEL runtime checks were unavailable on this host. Branch review and pull request #11 are complete; the protected signed release remains.
 
 ## Global Constraints
 
@@ -63,4 +63,5 @@
 - [x] Bump the application version for a new immutable release and refresh all package/version documents from actual build output.
 - [x] Run the complete locked build and high audit gate, verify `SHA256SUMS`, inspect native fuses, and run Fedora KDE signed-out/sandbox checks.
 - [x] Validate installer, update, and uninstall paths in a disposable home with a test signing key.
-- [ ] Review changes, prepare a pull request, and perform the protected signed release only after the merged tag and owner approval required by the release workflow.
+- [x] Review changes, prepare a pull request, and merge after CI.
+- [ ] Perform the protected signed release only after the merged tag and owner approval required by the release workflow.
