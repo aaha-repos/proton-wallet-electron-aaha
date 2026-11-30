@@ -1,11 +1,11 @@
 {
   "name": "proton-wallet-electron-aaha",
   "productName": "proton-wallet-electron-aaha",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "templateVersion": "3.0.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/adamnold/proton-wallet-electron-aaha.git"
+    "url": "https://github.com/aaha-repos/proton-wallet-electron-aaha.git"
   },
   "engines": {
     "node": "24.22.3",

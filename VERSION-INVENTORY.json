@@ -1,19 +1,19 @@
 {
-  "observedDate": "2026-10-11",
+  "observedDate": "2026-11-29",
   "wrapper": "proton-wallet-electron-aaha",
-  "wrapperVersion": "2.0.0",
+  "wrapperVersion": "2.0.1",
   "templateVersion": "3.0.0",
   "templateCommit": "f76f479eaed13dc769c52fd31ad1273fe6de6f26",
   "runtime": {
-    "node": "24.21.0",
+    "node": "24.22.3",
     "acorn": "8.18.0",
     "ada": "4.0.0",
     "amaro": "1.1.11",
-    "ares": "1.34.8",
+    "ares": "1.34.9",
     "brotli": "1.2.0",
     "cldr": "48.0",
     "icu": "78.2",
-    "llhttp": "9.4.3",
+    "llhttp": "9.4.4",
     "merve": "1.2.2",
     "modules": "149",
     "napi": "10",
@@ -23,27 +23,27 @@
     "nghttp3": "",
     "ngtcp2": "",
     "openssl": "0.0.0",
-    "simdjson": "4.6.7",
+    "simdjson": "4.6.11",
     "simdutf": "7.7.0",
-    "sqlite": "3.53.4",
-    "tz": "2026d",
-    "undici": "7.29.1",
+    "sqlite": "3.54.1",
+    "tz": "2026e",
+    "undici": "7.30.2",
     "unicode": "17.0",
     "uv": "1.52.1",
     "uvwasi": "0.0.23",
-    "v8": "15.2.124.28-electron.0",
+    "v8": "15.2.124.45-electron.0",
     "zlib": "1.3.2.1-motley",
     "zstd": "1.6.0",
-    "electron": "44.7.0",
-    "chrome": "152.0.7977.130"
+    "electron": "44.11.6",
+    "chrome": "152.0.7977.169"
   },
   "buildPins": {
-    "node": "24.21.0",
-    "npm": "11.19.0"
+    "node": "24.22.3",
+    "npm": "11.19.1"
   },
   "packaging": {
-    "electron": "44.7.0",
-    "electron-builder": "26.17.0",
+    "electron": "44.11.6",
+    "electron-builder": "26.18.1",
     "@electron/fuses": "2.1.3"
   },
   "dependencyInstances": 284,
@@ -51,7 +51,8 @@
   "remoteService": {
     "signedOutAccountUI": "5.0.426.0",
     "walletSignedInUI": "not observed",
-    "note": "Remote service changes independently; account UI version is not the Wallet version."
+    "note": "Signed-out account UI was observed on 2026-10-11 and may have changed. The remote service updates independently; account UI version is not the Wallet version.",
+    "observedDate": "2026-10-11"
   },
   "dependencies": [
     {
@@ -365,7 +366,7 @@
     {
       "location": "node_modules/app-builder-lib",
       "name": "app-builder-lib",
-      "version": "26.17.0",
+      "version": "26.18.1",
       "development": true,
       "optional": false
     },
@@ -533,14 +534,14 @@
     {
       "location": "node_modules/builder-util",
       "name": "builder-util",
-      "version": "26.16.0",
+      "version": "26.18.1",
       "development": true,
       "optional": false
     },
     {
       "location": "node_modules/builder-util-runtime",
       "name": "builder-util-runtime",
-      "version": "9.7.0",
+      "version": "9.7.1",
       "development": true,
       "optional": false
     },
@@ -778,7 +779,7 @@
     {
       "location": "node_modules/dmg-builder",
       "name": "dmg-builder",
-      "version": "26.17.0",
+      "version": "26.18.1",
       "development": true,
       "optional": false
     },
@@ -820,28 +821,28 @@
     {
       "location": "node_modules/electron",
       "name": "electron",
-      "version": "44.7.0",
+      "version": "44.11.6",
       "development": true,
       "optional": false
     },
     {
       "location": "node_modules/electron-builder",
       "name": "electron-builder",
-      "version": "26.17.0",
+      "version": "26.18.1",
       "development": true,
       "optional": false
     },
     {
       "location": "node_modules/electron-builder-squirrel-windows",
       "name": "electron-builder-squirrel-windows",
-      "version": "26.17.0",
+      "version": "26.18.1",
       "development": true,
       "optional": false
     },
     {
       "location": "node_modules/electron-publish",
       "name": "electron-publish",
-      "version": "26.16.0",
+      "version": "26.18.1",
       "development": true,
       "optional": false
     },
@@ -967,7 +968,7 @@
     {
       "location": "node_modules/fast-uri",
       "name": "fast-uri",
-      "version": "3.1.8",
+      "version": "3.1.9",
       "development": true,
       "optional": false
     },
@@ -1450,7 +1451,7 @@
     {
       "location": "node_modules/node-gyp/node_modules/undici",
       "name": "undici",
-      "version": "6.29.0",
+      "version": "6.29.1",
       "development": true,
       "optional": false
     },
@@ -1926,7 +1927,7 @@
     {
       "location": "node_modules/undici",
       "name": "undici",
-      "version": "7.29.1",
+      "version": "7.30.2",
       "development": true,
       "optional": true
     },
