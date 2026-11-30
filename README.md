@@ -16,7 +16,7 @@ Authenticate [release.pub](release.pub) independently: a key downloaded beside a
 
 Default: `~/.local/opt/aaha/proton-wallet-electron-aaha`. Custom absolute roots ending in `/proton-wallet-electron-aaha` are supported with `--install-root`. The x86_64 AppImage can also run directly: FUSE mounting must be permitted, or set `APPIMAGE_EXTRACT_AND_RUN=1` to extract and run it. Both paths still require the namespace sandbox checks. The build also creates `dist/linux-unpacked` internally; it is not a published install package or an installer input. This repository does not publish RPM, DEB, Flatpak, Snap, container, or native Qt packages.
 
-Updates are manual: verify/install a published release and restart. There is no background updater. Existing users will need to install v2.0.1 after it is published to receive its changes; old releases/tags remain historical records with their original names.
+Updates are manual: verify/install a published release and restart. There is no background updater. Existing users must install the v2.0.1 release to receive its changes; old releases/tags remain historical records with their original names.
 
 ## Upgrade from proton-wallet-aaha
 
